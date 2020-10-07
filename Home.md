@@ -8,8 +8,8 @@ Beauty Expert application is very useful in a country like India where girls are
 Target group for this application will be Indian girls who know how to do all the things like eyebrows, nail art, facial, waxing, mehndi and designing etc. and the girls as a customers who wants to get these things done and who does not have so much money to go to saloon.
 
 # Technology used
-Framework - Vue Js
-Language - java script
+Framework - Vue Js,
+Language - java script,
 Backend - Firebase, 
 Library - Bootstrap Vue
 
