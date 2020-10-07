@@ -1,4 +1,4 @@
-*Project Overview*
+# *Project Overview*
 Beauty Expert application is where the customers can find beauty expert in whatever field they need. For example : if any girl wants to make her eyebrows  and she does not have so much time to go to beauty saloon and she have not booked her appointment as well. Then she can use this application and find the person who is expert it making eyebrows and check the address and contact her.  
 
 # WHY beauty Expert application is useful?
