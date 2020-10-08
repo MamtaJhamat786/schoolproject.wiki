@@ -13,5 +13,7 @@ Language - JavaScript,
 Backend - Firebase, 
 Library - Bootstrap vue
 
+# Planning process
+ As this application contains 6 different views and I want to make two views until 20th October. 
 
 
