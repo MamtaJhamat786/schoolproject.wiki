@@ -16,7 +16,11 @@ Backend - Firebase,
 Library - Bootstrap vue
 
 # Planning process
- As this application contains 6 different views and I want to make design of how the application is going to work and Login and signup functionality with authentication using firebase. 
+ As this application contains 5 different views and I want to make design of how the application is going to work and Login and signup functionality with authentication using firebase until 20th october. 
+until 27th october - About, Home page(data will come from database)
+until 3rd November - More Info Page, and update cards that will be shown on home page 
+So Until 10th of November application would be ready and In the last week if there will be something left or i come up with more idea and that can be implemented with in small period of time will be implemented.
+
 
 
 
