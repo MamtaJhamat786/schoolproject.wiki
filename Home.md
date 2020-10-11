@@ -14,6 +14,7 @@ Backend - Firebase,
 Library - Bootstrap vue
 
 # Planning process
- As this application contains 6 different views and I want to make two views until 20th October. 
+ As this application contains 6 different views and I want to make design of how the application is going to work and Login and signup functionality with authentication using firebase. 
+
 
 
