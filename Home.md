@@ -17,6 +17,10 @@ Target group for this application will be Indian girls who know how to do all th
 * Backend - Firebase, 
 * Library - Bootstrap vue
 
+#  As a client or beauty expert view
+This application will allow customers to find beauty experts but at the same time if you want to use it as a beauty expert and wants to see other beauty experts still the person will be able to do that. While signing up to the application person will be able to select if she wants to use it as a beauty expert or as a client. It will look like as shown below: 
+https://drive.google.com/file/d/1jbDngABzFez1WKgftWx8YNhSmzTUmTMs/view?usp=sharing
+
 # Planning process
  As this application contains 5 different views So 
 1. I want to make design of how the application is going to work and Login and signup functionality with authentication using firebase until 20th october. 
