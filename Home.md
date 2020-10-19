@@ -18,7 +18,7 @@ Target group for this application will be Indian girls who know how to do all th
 * Library - Bootstrap vue
 
 #  As a client or beauty expert view
-This application will allow customers to find beauty experts but at the same time if you want to use it as a beauty expert and wants to see other beauty experts still the person will be able to do that. While signing up to the application person will be able to select if she wants to use it as a beauty expert or as a client. It will look like as shown below: 
+This application will allow customers to find beauty experts but at the same time if you want to use it as a beauty expert and wants to see other beauty experts still the person will be able to do that. While signing up to the application person will be able to select if she wants to use it as a beauty expert and upload data so that others will be able to find her or as a client. It will look like as shown below: 
 https://drive.google.com/file/d/1jbDngABzFez1WKgftWx8YNhSmzTUmTMs/view?usp=sharing
 
 # Planning process
