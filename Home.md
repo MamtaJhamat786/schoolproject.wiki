@@ -21,6 +21,9 @@ Target group for this application will be Indian girls who know how to do all th
 This application will allow customers to find beauty experts but at the same time if you want to use it as a beauty expert and wants to see other beauty experts still the person will be able to do that. While signing up to the application person will be able to select if she wants to use it as a beauty expert and upload data so that others will be able to find her or as a client. It will look like as shown below: 
 https://drive.google.com/file/d/1jbDngABzFez1WKgftWx8YNhSmzTUmTMs/view?usp=sharing
 
+# Current progress 
+I have completed Signup page(using authentication),Login, About and Home page (data is coming from backend firebase) that I have planned to do until 27th of october. 
+
 # Planning process
  As this application contains 5 different views So 
 1. I want to make design of how the application is going to work and Login and signup functionality with authentication using firebase until 20th october. 
