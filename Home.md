@@ -19,7 +19,7 @@ Target group for this application will be Indian girls who know how to do all th
 * Backend - Firebase, 
 * Library - Bootstrap vue
 
-#  As a client or beauty expert view
+#  As a client or beauty expert 
 This application will allow customers to find beauty experts but at the same time if you want to use it as a beauty expert and wants to see other beauty experts still the person will be able to do that. While signing up to the application person will be able to select if she wants to use it as a beauty expert and upload data so that others will be able to find her or as a client. It will look like as shown below: 
 https://drive.google.com/file/d/1jbDngABzFez1WKgftWx8YNhSmzTUmTMs/view?usp=sharing
  
@@ -29,6 +29,9 @@ https://drive.google.com/file/d/1jbDngABzFez1WKgftWx8YNhSmzTUmTMs/view?usp=shari
 2. until 27th october - About, Home page(data will come from database) in cards.
 3. until 3rd November - More Info Page, and update cards that will be shown on home page 
 4. So Until 10th of November application would be ready and In the last week if there will be something left or i come up with more idea and that can be implemented with in small period of time will be implemented.
+
+# How to use this application
+if anyone wants to use beauty expert application then they have to create an account to get full details of some particular beauty expert. If they do not want to create an account still they will be able to see beauty expert but they will not be able to get contacts(email, phone number, address) of any beauty expert. They can also see About page to understand what this application is doing. By using this application any person will be able to make account as a beauty expert as well and still will be able to see other beauty experts.
 
 
 
